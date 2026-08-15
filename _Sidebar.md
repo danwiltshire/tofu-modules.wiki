@@ -11,6 +11,7 @@
         <li><a href="/danwiltshire/tofu-modules/wiki/aws∕event_bus#attributes">Attributes</a></li>
         <li><a href="/danwiltshire/tofu-modules/wiki/aws∕event_bus#changelog">Changelog</a>
           <ul>
+               <li><a href="/danwiltshire/tofu-modules/wiki/aws∕event_bus#v101-2026-08-15">v1.0.1 (2026-08-15)</a></li>
                <li><a href="/danwiltshire/tofu-modules/wiki/aws∕event_bus#v100-2026-08-15">v1.0.0 (2026-08-15)</a></li>
           </ul>
         </li>
@@ -25,6 +26,7 @@
         <li><a href="/danwiltshire/tofu-modules/wiki/aws∕eventbridge_global_endpoint#attributes">Attributes</a></li>
         <li><a href="/danwiltshire/tofu-modules/wiki/aws∕eventbridge_global_endpoint#changelog">Changelog</a>
           <ul>
+               <li><a href="/danwiltshire/tofu-modules/wiki/aws∕eventbridge_global_endpoint#v101-2026-08-15">v1.0.1 (2026-08-15)</a></li>
                <li><a href="/danwiltshire/tofu-modules/wiki/aws∕eventbridge_global_endpoint#v100-2026-08-15">v1.0.0 (2026-08-15)</a></li>
           </ul>
         </li>
@@ -39,6 +41,7 @@
         <li><a href="/danwiltshire/tofu-modules/wiki/aws∕eventbridge_schedule#attributes">Attributes</a></li>
         <li><a href="/danwiltshire/tofu-modules/wiki/aws∕eventbridge_schedule#changelog">Changelog</a>
           <ul>
+               <li><a href="/danwiltshire/tofu-modules/wiki/aws∕eventbridge_schedule#v101-2026-08-15">v1.0.1 (2026-08-15)</a></li>
                <li><a href="/danwiltshire/tofu-modules/wiki/aws∕eventbridge_schedule#v100-2026-08-15">v1.0.0 (2026-08-15)</a></li>
           </ul>
         </li>
@@ -53,6 +56,7 @@
         <li><a href="/danwiltshire/tofu-modules/wiki/aws∕lambda_function_image#attributes">Attributes</a></li>
         <li><a href="/danwiltshire/tofu-modules/wiki/aws∕lambda_function_image#changelog">Changelog</a>
           <ul>
+               <li><a href="/danwiltshire/tofu-modules/wiki/aws∕lambda_function_image#v101-2026-08-15">v1.0.1 (2026-08-15)</a></li>
                <li><a href="/danwiltshire/tofu-modules/wiki/aws∕lambda_function_image#v100-2026-08-15">v1.0.0 (2026-08-15)</a></li>
           </ul>
         </li>

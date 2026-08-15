@@ -7,10 +7,10 @@ providing an overview of their functionality and the latest versions.
 
 | Module Name | Latest Version |
 | -- | -- |
-| [aws/event_bus](/danwiltshire/tofu-modules/wiki/aws∕event_bus) | v1.0.0 |
-| [aws/eventbridge_global_endpoint](/danwiltshire/tofu-modules/wiki/aws∕eventbridge_global_endpoint) | v1.0.0 |
-| [aws/eventbridge_schedule](/danwiltshire/tofu-modules/wiki/aws∕eventbridge_schedule) | v1.0.0 |
-| [aws/lambda_function_image](/danwiltshire/tofu-modules/wiki/aws∕lambda_function_image) | v1.0.0 |
+| [aws/event_bus](/danwiltshire/tofu-modules/wiki/aws∕event_bus) | v1.0.1 |
+| [aws/eventbridge_global_endpoint](/danwiltshire/tofu-modules/wiki/aws∕eventbridge_global_endpoint) | v1.0.1 |
+| [aws/eventbridge_schedule](/danwiltshire/tofu-modules/wiki/aws∕eventbridge_schedule) | v1.0.1 |
+| [aws/lambda_function_image](/danwiltshire/tofu-modules/wiki/aws∕lambda_function_image) | v1.0.1 |
 
 ## How to Use
 

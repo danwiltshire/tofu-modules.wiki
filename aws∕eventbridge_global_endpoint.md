@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "aws_eventbridge_global_endpoint" {
-  source = "git::https://github.com/danwiltshire/tofu-modules.git?ref=aws/eventbridge_global_endpoint/v1.0.0"
+  source = "git::https://github.com/danwiltshire/tofu-modules.git?ref=aws/eventbridge_global_endpoint/v1.0.1"
 
   # See inputs below for additional required parameters
 }
@@ -55,12 +55,18 @@ No modules.
 
 | Name | Description |
 |------|-------------|
-| <a name="output_endpoint_id"></a> [endpoint\_id](#output\_endpoint\_id) | n/a |
-| <a name="output_endpoint_url"></a> [endpoint\_url](#output\_endpoint\_url) | n/a |
+| <a name="output_endpoint_id"></a> [endpoint\_id](#output\_endpoint\_id) | The generated endpoint identifier from the EventBridge global endpoint URL. |
+| <a name="output_endpoint_url"></a> [endpoint\_url](#output\_endpoint\_url) | The HTTPS URL of the EventBridge global endpoint. |
 
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v1.0.1` (2026-08-15)
+
+- :twisted_rightwards_arrows:**[PR #2](https://github.com/danwiltshire/tofu-modules/pull/2)** - chore: Add output descriptions
+
+<!-- techpivot/terraform-module-releaser:release-pr:1:danwiltshire/tofu-modules#2 -->
 
 ## `v1.0.0` (2026-08-15)
 

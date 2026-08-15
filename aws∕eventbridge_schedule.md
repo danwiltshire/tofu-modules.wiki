@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "aws_eventbridge_schedule" {
-  source = "git::https://github.com/danwiltshire/tofu-modules.git?ref=aws/eventbridge_schedule/v1.0.0"
+  source = "git::https://github.com/danwiltshire/tofu-modules.git?ref=aws/eventbridge_schedule/v1.0.1"
 
   # See inputs below for additional required parameters
 }
@@ -53,13 +53,19 @@ No modules.
 
 | Name | Description |
 |------|-------------|
-| <a name="output_role_arn"></a> [role\_arn](#output\_role\_arn) | n/a |
-| <a name="output_schedule_arn"></a> [schedule\_arn](#output\_schedule\_arn) | n/a |
-| <a name="output_schedule_name"></a> [schedule\_name](#output\_schedule\_name) | n/a |
+| <a name="output_role_arn"></a> [role\_arn](#output\_role\_arn) | The ARN of the IAM role used by the EventBridge schedule. |
+| <a name="output_schedule_arn"></a> [schedule\_arn](#output\_schedule\_arn) | The ARN of the EventBridge schedule. |
+| <a name="output_schedule_name"></a> [schedule\_name](#output\_schedule\_name) | The name of the EventBridge schedule. |
 
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v1.0.1` (2026-08-15)
+
+- :twisted_rightwards_arrows:**[PR #2](https://github.com/danwiltshire/tofu-modules/pull/2)** - chore: Add output descriptions
+
+<!-- techpivot/terraform-module-releaser:release-pr:1:danwiltshire/tofu-modules#2 -->
 
 ## `v1.0.0` (2026-08-15)
 
