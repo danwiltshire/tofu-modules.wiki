@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "aws_s3_bucket" {
-  source = "git::https://github.com/danwiltshire/tofu-modules.git?ref=aws/s3_bucket/v1.0.5"
+  source = "git::https://github.com/danwiltshire/tofu-modules.git?ref=aws/s3_bucket/v1.0.6"
 
   # See inputs below for additional required parameters
 }
@@ -57,6 +57,12 @@ No modules.
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v1.0.6` (2026-08-29)
+
+- :twisted_rightwards_arrows:**[PR #11](https://github.com/danwiltshire/tofu-modules/pull/11)** - chore: Remove label module, prefer vanilla objects.
+
+<!-- techpivot/terraform-module-releaser:release-pr:1:danwiltshire/tofu-modules#11 -->
 
 ## `v1.0.5` (2026-08-29)
 
