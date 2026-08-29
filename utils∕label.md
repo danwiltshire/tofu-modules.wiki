@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "utils_label" {
-  source = "git::https://github.com/danwiltshire/tofu-modules.git?ref=utils/label/v1.0.1"
+  source = "git::https://github.com/danwiltshire/tofu-modules.git?ref=utils/label/v1.0.2"
 
   # See inputs below for additional required parameters
 }
@@ -37,6 +37,7 @@ No resources.
 | <a name="input_environment"></a> [environment](#input\_environment) | The deployment environment identifier used as the second segment of organisation-wide resource names, for example prod or staging. | `string` | n/a | yes |
 | <a name="input_id"></a> [id](#input\_id) | The stable workload, component, or instance identifier used as the third segment of organisation-wide resource names, for example api. | `string` | n/a | yes |
 | <a name="input_purpose"></a> [purpose](#input\_purpose) | The optional resource purpose identifier, for example logs or artifacts. | `string` | `null` | no |
+| <a name="input_repo_url"></a> [repo\_url](#input\_repo\_url) | The repository URL, for example https://github.com/my-org/my-repo. | `string` | n/a | yes |
 
 ## Outputs
 
@@ -47,6 +48,12 @@ No resources.
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v1.0.2` (2026-08-29)
+
+- :twisted_rightwards_arrows:**[PR #7](https://github.com/danwiltshire/tofu-modules/pull/7)** - chore: Adds the repo url property to the label module.
+
+<!-- techpivot/terraform-module-releaser:release-pr:1:danwiltshire/tofu-modules#7 -->
 
 ## `v1.0.1` (2026-08-29)
 
