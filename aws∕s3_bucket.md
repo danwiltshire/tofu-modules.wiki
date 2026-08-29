@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "aws_s3_bucket" {
-  source = "git::https://github.com/danwiltshire/tofu-modules.git?ref=aws/s3_bucket/v1.0.3"
+  source = "git::https://github.com/danwiltshire/tofu-modules.git?ref=aws/s3_bucket/v1.0.4"
 
   # See inputs below for additional required parameters
 }
@@ -34,7 +34,6 @@ No modules.
 | Name | Type |
 |------|------|
 | [aws_s3_bucket.this](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/s3_bucket) | resource |
-| [aws_s3_bucket_acl.this](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/s3_bucket_acl) | resource |
 | [aws_s3_bucket_public_access_block.this](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/s3_bucket_public_access_block) | resource |
 | [aws_s3_bucket_server_side_encryption_configuration.this](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/s3_bucket_server_side_encryption_configuration) | resource |
 | [aws_s3_bucket_versioning.this](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/s3_bucket_versioning) | resource |
@@ -58,6 +57,12 @@ No modules.
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v1.0.4` (2026-08-29)
+
+- :twisted_rightwards_arrows:**[PR #9](https://github.com/danwiltshire/tofu-modules/pull/9)** - fix: Pull out S3 Bucket ACL.
+
+<!-- techpivot/terraform-module-releaser:release-pr:1:danwiltshire/tofu-modules#9 -->
 
 ## `v1.0.3` (2026-08-29)
 
