@@ -63,4 +63,18 @@
       </ul>
     </details>
   </li>
+  <li>
+    <details>
+      <summary><a href="/danwiltshire/tofu-modules/wiki/utils∕label"><b>utils/label</b></a></summary>
+      <ul>
+        <li><a href="/danwiltshire/tofu-modules/wiki/utils∕label#usage">Usage</a></li>
+        <li><a href="/danwiltshire/tofu-modules/wiki/utils∕label#attributes">Attributes</a></li>
+        <li><a href="/danwiltshire/tofu-modules/wiki/utils∕label#changelog">Changelog</a>
+          <ul>
+               <li><a href="/danwiltshire/tofu-modules/wiki/utils∕label#v100-2026-08-29">v1.0.0 (2026-08-29)</a></li>
+          </ul>
+        </li>
+      </ul>
+    </details>
+  </li>
 </ul>
