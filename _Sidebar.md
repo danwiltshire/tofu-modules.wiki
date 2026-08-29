@@ -71,6 +71,7 @@
         <li><a href="/danwiltshire/tofu-modules/wiki/aws∕s3_bucket#attributes">Attributes</a></li>
         <li><a href="/danwiltshire/tofu-modules/wiki/aws∕s3_bucket#changelog">Changelog</a>
           <ul>
+               <li><a href="/danwiltshire/tofu-modules/wiki/aws∕s3_bucket#v102-2026-08-29">v1.0.2 (2026-08-29)</a></li>
                <li><a href="/danwiltshire/tofu-modules/wiki/aws∕s3_bucket#v101-2026-08-29">v1.0.1 (2026-08-29)</a></li>
                <li><a href="/danwiltshire/tofu-modules/wiki/aws∕s3_bucket#v100-2026-08-29">v1.0.0 (2026-08-29)</a></li>
           </ul>

@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "aws_s3_bucket" {
-  source = "git::https://github.com/danwiltshire/tofu-modules.git?ref=aws/s3_bucket/v1.0.1"
+  source = "git::https://github.com/danwiltshire/tofu-modules.git?ref=aws/s3_bucket/v1.0.2"
 
   # See inputs below for additional required parameters
 }
@@ -43,7 +43,7 @@ No modules.
 
 | Name | Description | Type | Default | Required |
 |------|-------------|------|---------|:--------:|
-| <a name="input_context"></a> [context](#input\_context) | The standard naming context used to derive deterministic resource names.<br/><br/>- application: The stable application identifier.<br/>- environment: The deployment environment identifier.<br/>- id: The stable workload, component, or instance identifier.<br/>- purpose: The optional resource purpose identifier. | <pre>object({<br/>    application = string<br/>    environment = string<br/>    id          = string<br/>    purpose     = optional(string)<br/>  })</pre> | n/a | yes |
+| <a name="input_context"></a> [context](#input\_context) | The standard naming context used to derive deterministic resource names.<br/><br/>- application: The stable application identifier.<br/>- environment: The deployment environment identifier.<br/>- id: The stable workload, component, or instance identifier.<br/>- purpose: The resource purpose identifier. | <pre>object({<br/>    application = string<br/>    environment = string<br/>    id          = string<br/>    purpose     = string<br/>  })</pre> | n/a | yes |
 
 ## Outputs
 
@@ -58,6 +58,12 @@ No modules.
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v1.0.2` (2026-08-29)
+
+- :twisted_rightwards_arrows:**[PR #6](https://github.com/danwiltshire/tofu-modules/pull/6)** - chore: Require purpose var on S3 Bucket.
+
+<!-- techpivot/terraform-module-releaser:release-pr:1:danwiltshire/tofu-modules#6 -->
 
 ## `v1.0.1` (2026-08-29)
 
