@@ -11,8 +11,8 @@ providing an overview of their functionality and the latest versions.
 | [aws/eventbridge_global_endpoint](/danwiltshire/tofu-modules/wiki/aws∕eventbridge_global_endpoint) | v1.0.1 |
 | [aws/eventbridge_schedule](/danwiltshire/tofu-modules/wiki/aws∕eventbridge_schedule) | v1.0.1 |
 | [aws/lambda_function_image](/danwiltshire/tofu-modules/wiki/aws∕lambda_function_image) | v1.0.1 |
-| [aws/s3_bucket](/danwiltshire/tofu-modules/wiki/aws∕s3_bucket) | v1.0.4 |
-| [utils/label](/danwiltshire/tofu-modules/wiki/utils∕label) | v1.0.2 |
+| [aws/s3_bucket](/danwiltshire/tofu-modules/wiki/aws∕s3_bucket) | v1.0.5 |
+| [utils/label](/danwiltshire/tofu-modules/wiki/utils∕label) | v1.0.3 |
 
 ## How to Use
 

@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "aws_s3_bucket" {
-  source = "git::https://github.com/danwiltshire/tofu-modules.git?ref=aws/s3_bucket/v1.0.4"
+  source = "git::https://github.com/danwiltshire/tofu-modules.git?ref=aws/s3_bucket/v1.0.5"
 
   # See inputs below for additional required parameters
 }
@@ -42,7 +42,7 @@ No modules.
 
 | Name | Description | Type | Default | Required |
 |------|-------------|------|---------|:--------:|
-| <a name="input_context"></a> [context](#input\_context) | The standard naming context used to derive deterministic resource names.<br/><br/>- application: The stable application identifier.<br/>- environment: The deployment environment identifier.<br/>- id: The stable workload, component, or instance identifier.<br/>- purpose: The required resource purpose identifier for this module.<br/>- repo\_url: The full repository URL. | <pre>object({<br/>    application = string<br/>    environment = string<br/>    id          = string<br/>    purpose     = string<br/>    repo_url    = string<br/>  })</pre> | n/a | yes |
+| <a name="input_context"></a> [context](#input\_context) | The standard naming context used to derive deterministic resource names.<br/><br/>- application: The stable application identifier.<br/>- environment: The deployment environment identifier.<br/>- component: The stable workload or subsystem identifier.<br/>- resource\_purpose: The required identifier describing the resource's purpose for this module.<br/>- repo\_url: The full repository URL. | <pre>object({<br/>    application      = string<br/>    environment      = string<br/>    component        = string<br/>    resource_purpose = string<br/>    repo_url         = string<br/>  })</pre> | n/a | yes |
 
 ## Outputs
 
@@ -57,6 +57,12 @@ No modules.
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v1.0.5` (2026-08-29)
+
+- :twisted_rightwards_arrows:**[PR #10](https://github.com/danwiltshire/tofu-modules/pull/10)** - chore: Change key contract.
+
+<!-- techpivot/terraform-module-releaser:release-pr:1:danwiltshire/tofu-modules#10 -->
 
 ## `v1.0.4` (2026-08-29)
 
