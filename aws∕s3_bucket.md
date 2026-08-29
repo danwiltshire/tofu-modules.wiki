@@ -4,7 +4,7 @@ To use this module in your Terraform, refer to the below module example:
 
 ```hcl
 module "aws_s3_bucket" {
-  source = "git::https://github.com/danwiltshire/tofu-modules.git?ref=aws/s3_bucket/v1.0.0"
+  source = "git::https://github.com/danwiltshire/tofu-modules.git?ref=aws/s3_bucket/v1.0.1"
 
   # See inputs below for additional required parameters
 }
@@ -15,13 +15,15 @@ module "aws_s3_bucket" {
 <!-- BEGIN_TF_DOCS -->
 ## Requirements
 
-No requirements.
+| Name | Version |
+|------|---------|
+| <a name="requirement_aws"></a> [aws](#requirement\_aws) | ~> 6.0 |
 
 ## Providers
 
 | Name | Version |
 |------|---------|
-| <a name="provider_aws"></a> [aws](#provider\_aws) | n/a |
+| <a name="provider_aws"></a> [aws](#provider\_aws) | ~> 6.0 |
 
 ## Modules
 
@@ -56,6 +58,12 @@ No modules.
 <!-- END_TF_DOCS -->
 
 # Changelog
+
+## `v1.0.1` (2026-08-29)
+
+- :twisted_rightwards_arrows:**[PR #5](https://github.com/danwiltshire/tofu-modules/pull/5)** - chore: Add S3 Bucket provider.
+
+<!-- techpivot/terraform-module-releaser:release-pr:1:danwiltshire/tofu-modules#5 -->
 
 ## `v1.0.0` (2026-08-29)
 
