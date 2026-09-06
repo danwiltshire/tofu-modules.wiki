@@ -81,4 +81,18 @@
       </ul>
     </details>
   </li>
+  <li>
+    <details>
+      <summary><a href="/danwiltshire/tofu-modules/wiki/aws∕stepfunctions_state_machine"><b>aws/stepfunctions_state_machine</b></a></summary>
+      <ul>
+        <li><a href="/danwiltshire/tofu-modules/wiki/aws∕stepfunctions_state_machine#usage">Usage</a></li>
+        <li><a href="/danwiltshire/tofu-modules/wiki/aws∕stepfunctions_state_machine#attributes">Attributes</a></li>
+        <li><a href="/danwiltshire/tofu-modules/wiki/aws∕stepfunctions_state_machine#changelog">Changelog</a>
+          <ul>
+               <li><a href="/danwiltshire/tofu-modules/wiki/aws∕stepfunctions_state_machine#v100-2026-09-06">v1.0.0 (2026-09-06)</a></li>
+          </ul>
+        </li>
+      </ul>
+    </details>
+  </li>
 </ul>
