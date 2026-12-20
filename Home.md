@@ -11,6 +11,8 @@ providing an overview of their functionality and the latest versions.
 | [aws/eventbridge_global_endpoint](/danwiltshire/tofu-modules/wiki/aws∕eventbridge_global_endpoint) | v1.0.1 |
 | [aws/eventbridge_schedule](/danwiltshire/tofu-modules/wiki/aws∕eventbridge_schedule) | v1.0.1 |
 | [aws/lambda_function_image](/danwiltshire/tofu-modules/wiki/aws∕lambda_function_image) | v1.0.1 |
+| [aws/rolesanywhere_iam_role](/danwiltshire/tofu-modules/wiki/aws∕rolesanywhere_iam_role) | v1.0.0 |
+| [aws/rolesanywhere_trust_anchor](/danwiltshire/tofu-modules/wiki/aws∕rolesanywhere_trust_anchor) | v1.0.0 |
 | [aws/s3_bucket](/danwiltshire/tofu-modules/wiki/aws∕s3_bucket) | v1.0.6 |
 | [aws/stepfunctions_state_machine](/danwiltshire/tofu-modules/wiki/aws∕stepfunctions_state_machine) | v1.0.0 |
 

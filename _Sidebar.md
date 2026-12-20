@@ -65,6 +65,34 @@
   </li>
   <li>
     <details>
+      <summary><a href="/danwiltshire/tofu-modules/wiki/aws∕rolesanywhere_iam_role"><b>aws/rolesanywhere_iam_role</b></a></summary>
+      <ul>
+        <li><a href="/danwiltshire/tofu-modules/wiki/aws∕rolesanywhere_iam_role#usage">Usage</a></li>
+        <li><a href="/danwiltshire/tofu-modules/wiki/aws∕rolesanywhere_iam_role#attributes">Attributes</a></li>
+        <li><a href="/danwiltshire/tofu-modules/wiki/aws∕rolesanywhere_iam_role#changelog">Changelog</a>
+          <ul>
+               <li><a href="/danwiltshire/tofu-modules/wiki/aws∕rolesanywhere_iam_role#v100-2026-12-20">v1.0.0 (2026-12-20)</a></li>
+          </ul>
+        </li>
+      </ul>
+    </details>
+  </li>
+  <li>
+    <details>
+      <summary><a href="/danwiltshire/tofu-modules/wiki/aws∕rolesanywhere_trust_anchor"><b>aws/rolesanywhere_trust_anchor</b></a></summary>
+      <ul>
+        <li><a href="/danwiltshire/tofu-modules/wiki/aws∕rolesanywhere_trust_anchor#usage">Usage</a></li>
+        <li><a href="/danwiltshire/tofu-modules/wiki/aws∕rolesanywhere_trust_anchor#attributes">Attributes</a></li>
+        <li><a href="/danwiltshire/tofu-modules/wiki/aws∕rolesanywhere_trust_anchor#changelog">Changelog</a>
+          <ul>
+               <li><a href="/danwiltshire/tofu-modules/wiki/aws∕rolesanywhere_trust_anchor#v100-2026-12-20">v1.0.0 (2026-12-20)</a></li>
+          </ul>
+        </li>
+      </ul>
+    </details>
+  </li>
+  <li>
+    <details>
       <summary><a href="/danwiltshire/tofu-modules/wiki/aws∕s3_bucket"><b>aws/s3_bucket</b></a></summary>
       <ul>
         <li><a href="/danwiltshire/tofu-modules/wiki/aws∕s3_bucket#usage">Usage</a></li>
